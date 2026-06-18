@@ -1,0 +1,23 @@
+# ==========================================================================
+# EduX IT Services - Robots Configuration Engine
+# ==========================================================================
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /website-development.html
+Allow: /digital-marketing.html
+Allow: /seo-services.html
+Allow: /graphic-designing.html
+Allow: /video-editing.html
+Allow: /ai-solutions.html
+Allow: /smart-automation.html
+Allow: /cloud-solutions.html
+Allow: /advanced-seo-analytics.html
+
+# Disallow specific system or source files if any (Optional safety)
+Disallow: /*.json
+Disallow: /*.env
+
+# Global Search Crawler Sitemap Index Mapping
+Sitemap: https://eduxitservices.in/sitemap.xml

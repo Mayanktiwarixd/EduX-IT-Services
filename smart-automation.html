@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Intelligent Smart Automation Solutions by EduX IT Services. Automate repetitive tasks and streamline your business operations.">
+    <title>Smart Automation Solutions | EduX IT Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- Premium Inline Keyframes Animations --- */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.96); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* Dedicated Page Visual System Override */
+        .inner-hero { padding: 160px 0 60px 0; background: linear-gradient(180deg, rgba(37,99,235,0.08) 0%, transparent 100%); text-align: center; }
+        .inner-hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 16px; letter-spacing: -1px; color: #FFFFFF; animation: fadeInUp 0.6s ease forwards; }
+        .inner-hero p { max-width: 720px; margin: 0 auto; color: #94A3B8; font-size: 17px; animation: fadeInUp 0.8s ease forwards; }
+        
+        /* Automation Services Custom Grid */
+        .automation-services-section { padding: 40px 0 60px 0; }
+        .auto-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px; }
+        
+        .auto-card { 
+            background: #0F172A !important; 
+            border: 1px solid rgba(255, 255, 255, 0.08) !important; 
+            border-radius: 20px; 
+            padding: 32px;
+            display: flex; 
+            align-items: center;
+            gap: 20px;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); 
+            position: relative;
+            opacity: 0;
+            animation: scaleIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .auto-grid .auto-card:nth-child(1) { animation-delay: 0.05s; }
+        .auto-grid .auto-card:nth-child(2) { animation-delay: 0.15s; }
+        .auto-grid .auto-card:nth-child(3) { animation-delay: 0.25s; }
+        .auto-grid .auto-card:nth-child(4) { animation-delay: 0.35s; }
+        .auto-grid .auto-card:nth-child(5) { animation-delay: 0.45s; }
+        .auto-grid .auto-card:nth-child(6) { animation-delay: 0.55s; }
+
+        .auto-card:hover { transform: translateY(-8px) !important; border-color: rgba(168, 85, 247, 0.4) !important; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+        
+        .auto-icon { width: 52px; height: 50px; background: rgba(168, 85, 247, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; color: #a855f7; flex-shrink: 0; }
+        .auto-card h3 { font-size: 18px; font-weight: 700; color: #FFFFFF; line-height: 1.4; }
+
+        /* Why Choose Section Adjustments */
+        .wcu-auto-section { padding: 60px 0; border-top: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.01); }
+        .wcu-auto-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; text-align: center; }
+        .wcu-auto-card { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.04); padding: 24px; border-radius: 14px; transition: var(--transition); }
+        .wcu-auto-card:hover { border-color: rgba(168, 85, 247, 0.2); }
+        .wcu-auto-card i { font-size: 28px; color: #a855f7; margin-bottom: 14px; display: block; }
+        .wcu-auto-card h4 { font-size: 15px; font-weight: 700; color: #FFFFFF; }
+
+        /* Horizontal Minimalist Stats Block */
+        .horizontal-stats-section { padding: 60px 0; background: #060913; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .stats-three-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+        .minimal-stat-card { background: rgba(15, 23, 42, 0.3); border: 1px solid rgba(255, 255, 255, 0.04); border-radius: 14px; padding: 30px; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 130px; }
+        .stat-number { font-size: 36px; font-weight: 800; color: #a855f7; line-height: 1; margin-bottom: 8px; }
+        .stat-label { font-size: 13px; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 500; }
+
+        /* Premium Floating Custom Discount Strip Hook */
+        .discount-whatsapp-strip {
+            margin: 60px auto 60px auto;
+            max-width: 800px;
+            background: linear-gradient(135deg, rgba(168, 85, 247, 0.08) 0%, rgba(6, 182, 212, 0.08) 100%);
+            border: 1px dashed rgba(168, 85, 247, 0.4);
+            padding: 32px 24px;
+            border-radius: 16px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            animation: fadeInUp 0.8s ease forwards;
+            opacity: 0;
+        }
+        .discount-whatsapp-strip h3 { font-size: 22px; font-weight: 700; color: #FFFFFF; letter-spacing: -0.5px; }
+        .discount-whatsapp-strip p { color: #94A3B8; font-size: 14px; margin-top: -6px; }
+        .discount-whatsapp-strip h3 span { color: #25D366; }
+        .discount-btn {
+            background: #25D366; color: #FFFFFF; padding: 12px 28px; border-radius: 8px; font-weight: 700; font-size: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3); border: none; cursor: pointer;
+        }
+        .discount-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5); }
+
+        /* Light Theme Context Mapping */
+        body.light-theme .inner-hero h1, body.light-theme .discount-whatsapp-strip h3, body.light-theme .wcu-auto-card h4 { color: #0F172A; }
+        body.light-theme .auto-card h3 { color: #0F172A; }
+        body.light-theme .auto-card, body.light-theme .wcu-auto-card, body.light-theme .minimal-stat-card { background: #FFFFFF !important; border-color: rgba(15,23,42,0.08) !important; box-shadow: 0 10px 30px rgba(15,23,42,0.04); }
+        body.light-theme .stat-number { color: #a855f7; }
+        body.light-theme .horizontal-stats-section { background: #F1F5F9; }
+        body.light-theme .discount-whatsapp-strip { background: rgba(168, 85, 247, 0.03); border-color: rgba(168, 85, 247, 0.2); }
+    </style>
+</head>
+<body>
+
+    <!-- Premium Header Navbar -->
+    <header class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="edux png.png" alt="EduX IT Services Logo" class="nav-logo-img">
+            </a>
+            <div class="nav-btns">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="index.html" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Back to Hub</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service Hero Introduction -->
+    <section class="inner-hero">
+        <div class="container">
+            <span class="badge" style="background: rgba(168, 85, 247, 0.1); color: #a855f7; border-color: rgba(168, 85, 247, 0.2);">⚡ Smart Automations</span>
+            <h1>Automate Repetitive Tasks & Streamline Operations</h1>
+            <p>We help businesses save time, reduce manual work, and improve efficiency through customized automation systems.</p>
+        </div>
+    </section>
+
+    <!-- What We Offer Services Grid Layout -->
+    <section class="automation-services-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title" style="color: #a855f7;">Engine Stacks</span>
+                <h2>What We Offer</h2>
+            </div>
+
+            <div class="auto-grid">
+                
+                <!-- Workflow Automation -->
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Workflow Automation</h3>
+                </div>
+
+                <!-- Email Automation -->
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <h3>Email & Notification Automation</h3>
+                </div>
+
+                <!-- Lead Management -->
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fas fa-filter"></i></div>
+                    <h3>Lead Management Automation</h3>
+                </div>
+
+                <!-- CRM Integration -->
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fas fa-sync-alt"></i></div>
+                    <h3>CRM Integration & Automation</h3>
+                </div>
+
+                <!-- Data Processing -->
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fas fa-database"></i></div>
+                    <h3>Data Collection & Processing Automation</h3>
+                </div>
+
+                <!-- Optimization -->
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Business Process Optimization</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Smart Automation Strip -->
+    <section class="wcu-auto-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title" style="color: #a855f7;">Value Architecture</span>
+                <h2>Why Smart Automation?</h2>
+            </div>
+            <div class="wcu-auto-grid">
+                <div class="wcu-auto-card">
+                    <i class="fas fa-rocket"></i>
+                    <h4>Increase Productivity</h4>
+                </div>
+                <div class="wcu-auto-card">
+                    <i class="fas fa-stopwatch"></i>
+                    <h4>Save Time</h4>
+                </div>
+                <div class="wcu-auto-card">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h4>Reduce Operational Costs</h4>
+                </div>
+                <div class="wcu-auto-card">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <h4>Improve Efficiency</h4>
+                </div>
+                <div class="wcu-auto-card">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h4>Minimize Human Errors</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horizontal Minimalist Stats Block -->
+    <section class="horizontal-stats-section">
+        <div class="container stats-three-grid">
+            <div class="minimal-stat-card">
+                <h3 class="stat-number">10+</h3>
+                <p class="stat-label">Automations Created</p>
+            </div>
+            <div class="minimal-stat-card">
+                <h3 class="stat-number">99%</h3>
+                <p class="stat-label">Client Focused</p>
+            </div>
+            <div class="minimal-stat-card">
+                <h3 class="stat-number"><i class="fas fa-headset" style="font-size:28px;"></i></h3>
+                <p class="stat-label">24/7 Support Available</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Discount Trigger Callout Strip -->
+    <div class="discount-whatsapp-strip">
+        <h3>Ready to Automate Your Business?</h3>
+        <p>Let's build smart automation solutions that help your business work faster and smarter. 🚀</p>
+        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20interested%20in%20your%20Smart%20Automation%20solutions%20and%20want%20to%20claim%20my%20discount." target="_blank" class="discount-btn">
+            For More Discount Contact Us On WhatsApp <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Footer Contact Strip -->
+    <footer>
+        <div class="container text-center" style="padding-bottom: 20px;">
+            <p style="color: #94A3B8; font-size: 14px;">Have questions? Contact us at <strong>eduxitservices@gmail.com</strong> or call <strong>+91 88568 15411</strong></p>
+            <p style="color: #94A3B8; font-size: 12px; margin-top: 10px;">&copy; 2026 EduX IT Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Global Floating WhatsApp Action -->
+    <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20would%20like%20to%20know%20more%20about%20your%20services." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Theme Control & Inline Initialization Engine -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggle = document.getElementById('theme-toggle');
+            const themeIcon = themeToggle.querySelector('i');
+            
+            // Fast loader layer killer
+            const loader = document.getElementById('loader');
+            if (loader) {
+                setTimeout(() => {
+                    loader.style.opacity = '0';
+                    setTimeout(() => loader.style.display = 'none', 600);
+                }, 300);
+            }
+
+            // Theme Storage Verification
+            if (localStorage.getItem('theme') === 'light') {
+                document.body.classList.add('light-theme');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            }
+            themeToggle.addEventListener('click', () => {
+                document.body.classList.toggle('light-theme');
+                if (document.body.classList.contains('light-theme')) {
+                    themeIcon.classList.replace('fa-moon', 'fa-sun');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    themeIcon.classList.replace('fa-sun', 'fa-moon');
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+
+            const animatedElements = document.querySelectorAll('.auto-card, .wcu-auto-card');
+            animatedElements.forEach(el => el.classList.add('animate-ready'));
+        });
+    </script>
+</body>
+</html>

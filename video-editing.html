@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Video Editing Services by EduX IT Services. Creative edits with powerful impact.">
+    <title>Video Editing Services | EduX IT Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- Premium Inline Keyframes Animations --- */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.96); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 12px rgba(37, 99, 235, 0.2); }
+            100% { box-shadow: 0 0 24px rgba(37, 99, 235, 0.4); }
+        }
+
+        /* Dedicated Page Visual System Override */
+        .inner-hero { padding: 160px 0 60px 0; background: linear-gradient(180deg, rgba(37,99,235,0.08) 0%, transparent 100%); text-align: center; }
+        .inner-hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 16px; letter-spacing: -1px; color: #FFFFFF; animation: fadeInUp 0.6s ease forwards; }
+        .inner-hero p { max-width: 720px; margin: 0 auto; color: #94A3B8; font-size: 17px; animation: fadeInUp 0.8s ease forwards; }
+        
+        /* Fixed & Forced Visibility Pricing Section */
+        .pricing-section { padding: 40px 0 60px 0; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px; }
+        
+        /* Smooth Inline Render Engine Configuration */
+        .pricing-card { 
+            background: #0F172A !important; 
+            border: 1px solid rgba(255, 255, 255, 0.08) !important; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            display: flex; 
+            flex-direction: column; 
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); 
+            position: relative;
+            opacity: 0;
+            animation: scaleIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .pricing-grid .pricing-card:nth-child(1) { animation-delay: 0.1s; }
+        .pricing-grid .pricing-card:nth-child(2) { animation-delay: 0.25s; }
+        .pricing-grid .pricing-card:nth-child(3) { animation-delay: 0.4s; }
+
+        .pricing-card:hover { transform: translateY(-10px) !important; border-color: rgba(37, 99, 235, 0.5) !important; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+        .pricing-card.featured { border-color: #2563EB !important; box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15); }
+        
+        .card-header { padding: 32px 24px; text-align: center; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+        .plan-title { font-size: 18px; text-transform: uppercase; font-weight: 800; letter-spacing: 1px; color: #3b82f6; margin-bottom: 4px; }
+        .plan-subtitle { font-size: 13px; color: #94A3B8; margin-bottom: 16px; }
+        .plan-price { font-size: 42px; font-weight: 800; color: #FFFFFF; line-height: 1; }
+        .plan-price span { font-size: 13px; color: #94A3B8; font-weight: 500; display: block; margin-top: 6px; text-transform: uppercase; }
+        .price-note { font-size: 11px; color: #64748B; display: block; margin-top: 4px; }
+        
+        .card-body { padding: 32px 24px; flex-grow: 1; }
+        .features-title { font-size: 13px; text-transform: uppercase; font-weight: 700; color: #FFFFFF; margin-bottom: 20px; letter-spacing: 0.5px; }
+        .features-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+        .features-list li { font-size: 14px; color: #94A3B8; display: flex; align-items: flex-start; gap: 12px; text-align: left; transition: transform 0.25s ease; }
+        .pricing-card:hover .features-list li:hover { transform: translateX(4px); color: #FFFFFF; }
+        .features-list li i { color: #2563EB; font-size: 14px; margin-top: 3px; flex-shrink: 0; }
+        
+        .card-footer-info { padding: 24px; text-align: center; background: rgba(0,0,0,0.1); border-top: 1px solid rgba(255, 255, 255, 0.08); }
+        .best-for { font-size: 12px; color: #94A3B8; margin-bottom: 16px; }
+        .best-for strong { color: #FFFFFF; display: block; margin-top: 2px; font-size: 13px; }
+        
+        /* Promo Tier Layout Separation */
+        .promo-split-tier { display: flex; flex-direction: column; gap: 20px; }
+        .promo-sub-tier { padding: 12px 0; border-bottom: 1px dashed rgba(255,255,255,0.1); }
+        .promo-sub-tier:last-child { border: none; padding-bottom: 0; }
+        .promo-sub-tier h5 { font-size: 12px; text-transform: uppercase; color: #94A3B8; letter-spacing: 1px; margin-bottom: 6px; }
+
+        /* What You Get Features Grid */
+        .wyg-section { padding: 60px 0; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+        .wyg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center; }
+        .wyg-card { background: rgba(255,255,255,0.01); border: 1px solid rgba(255,255,255,0.04); padding: 24px 16px; border-radius: 12px; }
+        .wyg-card i { font-size: 24px; color: #06B6D4; margin-bottom: 12px; display: block; }
+        .wyg-card h5 { font-size: 13px; font-weight: 700; color: #FFFFFF; margin-bottom: 4px; text-transform: uppercase; }
+        .wyg-card p { font-size: 12px; color: #94A3B8; }
+
+        /* Premium Floating Custom Discount Strip Hook */
+        .discount-whatsapp-strip {
+            margin: 40px auto 60px auto;
+            max-width: 800px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(6, 182, 212, 0.08) 100%);
+            border: 1px dashed rgba(6, 182, 212, 0.4);
+            padding: 24px;
+            border-radius: 16px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            animation: fadeInUp 0.8s ease forwards;
+            animation-delay: 0.5s;
+            opacity: 0;
+        }
+        .discount-whatsapp-strip h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #FFFFFF;
+            letter-spacing: -0.5px;
+        }
+        .discount-whatsapp-strip h3 span { color: #25D366; }
+        .discount-btn {
+            background: #25D366;
+            color: #FFFFFF;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+        .discount-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+        }
+
+        /* Light Theme Context Mapping */
+        body.light-theme .inner-hero h1, body.light-theme .discount-whatsapp-strip h3 { color: #0F172A; }
+        body.light-theme .wyg-card h5 { color: #0F172A; }
+        body.light-theme .pricing-card, body.light-theme .wyg-card { background: #FFFFFF !important; border-color: rgba(15,23,42,0.08) !important; box-shadow: 0 10px 30px rgba(15,23,42,0.04); }
+        body.light-theme .plan-price, body.light-theme .features-title, body.light-theme .best-for strong { color: #0F172A; }
+        body.light-theme .card-footer-info { background: rgba(0, 0, 0, 0.02); }
+        body.light-theme .discount-whatsapp-strip { background: rgba(37, 99, 235, 0.03); border-color: rgba(37, 99, 235, 0.2); }
+    </style>
+</head>
+<body>
+
+    <!-- Premium Header Navbar -->
+    <header class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="edux png.png" alt="EduX IT Services Logo" class="nav-logo-img">
+            </a>
+            <div class="nav-btns">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="index.html" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Back to Hub</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service Hero Introduction (Reference: image_9bce70.jpg) -->
+    <section class="inner-hero">
+        <div class="container">
+            <span class="badge">Creative Edits. Powerful Impact.</span>
+            <h1>Professional Video Editing Services</h1>
+            <p>EduX IT Services handles next-gen cinematic post-production. We craft high-retention content tailored to enhance visual engagement matrices, stream layouts, and brand narrative footprints seamlessly.</p>
+        </div>
+    </section>
+
+    <!-- Pricing Matrix (Reference: image_9bce70.jpg) -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Packages</span>
+                <h2>Our Video Editing Packages</h2>
+            </div>
+
+            <div class="pricing-grid">
+                
+                <!-- REELS EDITING -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <div class="plan-title">Reels Editing</div>
+                        <div class="plan-subtitle">Short. Engaging. Impactful.</div>
+                        <div class="plan-price">₹499<span>Per Video</span></div>
+                    </div>
+                    <div class="card-body">
+                        <div class="features-title">Included Features:</div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> Up to 60 Seconds</li>
+                            <li><i class="fas fa-check-circle"></i> Dynamic Cuts & Transitions</li>
+                            <li><i class="fas fa-check-circle"></i> Text, Titles & Captions</li>
+                            <li><i class="fas fa-check-circle"></i> Background Music</li>
+                            <li><i class="fas fa-check-circle"></i> Color Correction</li>
+                            <li><i class="fas fa-check-circle"></i> Ready to Post</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer-info">
+                        <div class="best-for">Best For: <strong>Instagram Reels, Facebook Reels, Shorts, Trending Videos</strong></div>
+                        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20interested%20in%20the%20Reels%20Editing%20Package%20(₹499/video)." target="_blank" class="btn btn-primary btn-block">Order Reels Edit</a>
+                    </div>
+                </div>
+
+                <!-- YOUTUBE VIDEO EDITING (FEATURED) -->
+                <div class="pricing-card featured">
+                    <div class="card-header">
+                        <div class="plan-title">YouTube Video Editing</div>
+                        <div class="plan-subtitle">Engaging Content. Maximum Retention.</div>
+                        <div class="plan-price" style="font-size: 20px; color:#06B6D4; margin-bottom: 6px;">Upto 10 Minutes</div>
+                        <div class="plan-price">₹999<span>Per Video</span></div>
+                        <span class="price-note">(Vary on video length)</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="features-title">Included Features:</div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> Up to 10 Minutes</li>
+                            <li><i class="fas fa-check-circle"></i> Smooth Cuts & Transitions</li>
+                            <li><i class="fas fa-check-circle"></i> Intro / Outro</li>
+                            <li><i class="fas fa-check-circle"></i> Text, Titles & Lower Thirds</li>
+                            <li><i class="fas fa-check-circle"></i> Background Music</li>
+                            <li><i class="fas fa-check-circle"></i> Color Grading</li>
+                            <li><i class="fas fa-check-circle"></i> Audio Enhancement</li>
+                            <li><i class="fas fa-check-circle"></i> High Quality Export</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer-info">
+                        <div class="best-for">Best For: <strong>YouTube Creators, Vloggers, Tutorials, Informative Videos</strong></div>
+                        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20interested%20in%20the%20YouTube%20Video%20Editing%20Package%20(₹999/video)." target="_blank" class="btn btn-primary btn-block">Order YouTube Edit</a>
+                    </div>
+                </div>
+
+                <!-- PROMOTION VIDEO EDITING -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <div class="plan-title">Promotion Video Editing</div>
+                        <div class="plan-subtitle">Promote. Engage. Convert.</div>
+                        
+                        <div class="promo-split-tier">
+                            <div class="promo-sub-tier">
+                                <h5>Short Promo Videos</h5>
+                                <div class="plan-price" style="font-size: 28px;">₹499<span>Per Video</span></div>
+                            </div>
+                            <div class="promo-sub-tier">
+                                <h5>Larger Promo Videos</h5>
+                                <div class="plan-price" style="font-size: 28px;">₹999<span>Per Video</span></div>
+                            </div>
+                        </div>
+                        <span class="price-note" style="margin-top:10px;">(Vary on video length)</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="features-title">Included Features:</div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> Commercial Right Audiences Fit</li>
+                            <li><i class="fas fa-check-circle"></i> Premium Motion Effects</li>
+                            <li><i class="fas fa-check-circle"></i> Branding Logo Animations</li>
+                            <li><i class="fas fa-check-circle"></i> Corporate Dynamic Lower Thirds</li>
+                            <li><i class="fas fa-check-circle"></i> Advanced Narrative Pacing</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer-info">
+                        <div class="best-for">Best For: <strong>Business Promotions, Ads, Events, Brand Videos</strong></div>
+                        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20interested%20in%20the%20Promotion%20Video%20Editing%20Package." target="_blank" class="btn btn-primary btn-block">Order Promo Edit</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Get Deliverables Matrix (Reference: image_9bce70.jpg) -->
+    <section class="wyg-section">
+        <div class="container wyg-grid">
+            <div class="wyg-card">
+                <i class="fas fa-tv"></i>
+                <h5>High Quality</h5>
+                <p>1080p / 4K Export</p>
+            </div>
+            <div class="wyg-card">
+                <i class="fas fa-shipping-fast"></i>
+                <h5>Fast Delivery</h5>
+                <p>On-Time, Every Time</p>
+            </div>
+            <div class="wyg-card">
+                <i class="fas fa-infinity"></i>
+                <h5>Unlimited</h5>
+                <p>Revisions*</p>
+            </div>
+            <div class="wyg-card">
+                <i class="fas fa-magic"></i>
+                <h5>Creative Edits</h5>
+                <p>That Engage</p>
+            </div>
+            <div class="wyg-card">
+                <i class="fas fa-smile"></i>
+                <h5>100% Satisfaction</h5>
+                <p>Guaranteed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Discount Trigger Callout Strip -->
+    <div class="discount-whatsapp-strip">
+        <h3>For more discount contact us on <span>WhatsApp</span></h3>
+        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20looking%20for%20a%20special%20discount%20on%20Video%20Editing%20packages." target="_blank" class="discount-btn">
+            <i class="fab fa-whatsapp"></i> Contact For Discount
+        </a>
+    </div>
+
+    <!-- Footer Contact Strip -->
+    <footer>
+        <div class="container text-center" style="padding-bottom: 20px;">
+            <p style="color: #94A3B8; font-size: 14px;">Have questions? Contact us at <strong>eduxitservices@gmail.com</strong> or call <strong>+91 88568 15411</strong></p>
+            <p style="color: #94A3B8; font-size: 12px; margin-top: 10px;">&copy; 2026 EduX IT Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Global Floating WhatsApp Action -->
+    <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20would%20like%20to%20know%20more%20about%20your%20services." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Theme Control Automation script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggle = document.getElementById('theme-toggle');
+            const themeIcon = themeToggle.querySelector('i');
+            
+            const loader = document.getElementById('loader');
+            if (loader) {
+                setTimeout(() => {
+                    loader.style.opacity = '0';
+                    setTimeout(() => loader.style.display = 'none', 600);
+                }, 300);
+            }
+
+            if (localStorage.getItem('theme') === 'light') {
+                document.body.classList.add('light-theme');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            }
+            themeToggle.addEventListener('click', () => {
+                document.body.classList.toggle('light-theme');
+                if (document.body.classList.contains('light-theme')) {
+                    themeIcon.classList.replace('fa-moon', 'fa-sun');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    themeIcon.classList.replace('fa-sun', 'fa-moon');
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+
+            const animatedElements = document.querySelectorAll('.pricing-card, .wyg-card');
+            animatedElements.forEach(el => el.classList.add('animate-ready'));
+        });
+    </script>
+</body>
+</html>

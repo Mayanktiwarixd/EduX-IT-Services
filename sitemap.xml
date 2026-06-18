@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Main Landing Hub -->
+    <url>
+        <loc>https://eduxitservices.in/</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.00</priority>
+    </url>
+
+    <!-- Website Development Core Page -->
+    <url>
+        <loc>https://eduxitservices.in/website-development.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <!-- Digital Marketing Campaign Matrix Page -->
+    <url>
+        <loc>https://eduxitservices.in/digital-marketing.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <!-- Search Engine Optimization Page -->
+    <url>
+        <loc>https://eduxitservices.in/seo-services.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <!-- Graphic Designing Premium Page -->
+    <url>
+        <loc>https://eduxitservices.in/graphic-designing.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+    <!-- Video Editing Post-Production Page -->
+    <url>
+        <loc>https://eduxitservices.in/video-editing.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+    <!-- AI Powered Solutions Sub-Hub -->
+    <url>
+        <loc>https://eduxitservices.in/ai-solutions.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+    <!-- Smart Automation Framework Page -->
+    <url>
+        <loc>https://eduxitservices.in/smart-automation.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+    <!-- Cloud Infrastructure Setup Page -->
+    <url>
+        <loc>https://eduxitservices.in/cloud-solutions.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+    <!-- Advanced SEO Analytics Data Engine Page -->
+    <url>
+        <loc>https://eduxitservices.in/advanced-seo-analytics.html</loc>
+        <lastmod>2026-06-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+    </url>
+
+</urlset>

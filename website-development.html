@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Website Development Packages by EduX IT Services. Affordable pricing for powerful digital results.">
+    <title>Website Development Packages | EduX IT Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- Premium Inline Keyframes Animations --- */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.96); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 12px rgba(37, 99, 235, 0.2); }
+            100% { box-shadow: 0 0 24px rgba(37, 99, 235, 0.4); }
+        }
+
+        /* Dedicated Page Visual System Override */
+        .inner-hero { padding: 160px 0 60px 0; background: linear-gradient(180deg, rgba(37,99,235,0.08) 0%, transparent 100%); text-align: center; }
+        .inner-hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 16px; letter-spacing: -1px; color: #FFFFFF; animation: fadeInUp 0.6s ease forwards; }
+        .inner-hero p { max-width: 720px; margin: 0 auto; color: #94A3B8; font-size: 17px; animation: fadeInUp 0.8s ease forwards; }
+        
+        /* Fixed & Forced Visibility Pricing Section */
+        .pricing-section { padding: 40px 0 100px 0; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px; }
+        
+        /* Smooth Inline Render Engine Configuration */
+        .pricing-card { 
+            background: #0F172A !important; 
+            border: 1px solid rgba(255, 255, 255, 0.08) !important; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            display: flex; 
+            flex-direction: column; 
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); 
+            position: relative;
+            opacity: 0;
+            animation: scaleIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        /* Sequential stagger delays for beautiful load sequence */
+        .pricing-grid .pricing-card:nth-child(1) { animation-delay: 0.1s; }
+        .pricing-grid .pricing-card:nth-child(2) { animation-delay: 0.25s; }
+        .pricing-grid .pricing-card:nth-child(3) { animation-delay: 0.4s; }
+
+        .pricing-card:hover { transform: translateY(-10px) !important; border-color: rgba(37, 99, 235, 0.5) !important; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+        .pricing-card.featured { border-color: #2563EB !important; animation: scaleIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards, pulseGlow 3s infinite alternate; animation-delay: 0.25s; }
+        
+        .card-header { padding: 32px 24px; text-align: center; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+        .plan-title { font-size: 14px; text-transform: uppercase; font-weight: 800; letter-spacing: 1.5px; color: #3b82f6; margin-bottom: 12px; }
+        .pricing-card.featured .plan-title { color: #06B6D4; }
+        .plan-price { font-size: 42px; font-weight: 800; color: #FFFFFF; line-height: 1; }
+        .plan-price span { font-size: 13px; color: #94A3B8; font-weight: 500; display: block; margin-top: 6px; }
+        
+        .card-body { padding: 32px 24px; flex-grow: 1; }
+        .features-title { font-size: 13px; text-transform: uppercase; font-weight: 700; color: #FFFFFF; margin-bottom: 20px; letter-spacing: 0.5px; }
+        .features-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+        .features-list li { font-size: 14px; color: #94A3B8; display: flex; align-items: flex-start; gap: 12px; text-align: left; transition: transform 0.25s ease; }
+        .pricing-card:hover .features-list li:hover { transform: translateX(4px); color: #FFFFFF; }
+        .features-list li i { color: #2563EB; font-size: 14px; margin-top: 3px; flex-shrink: 0; }
+        .pricing-card.featured .features-list li i { color: #06B6D4; }
+        
+        .support-strip { background: rgba(37, 99, 235, 0.1); border-top: 1px solid rgba(37, 99, 235, 0.2); border-bottom: 1px solid rgba(37, 99, 235, 0.2); padding: 12px; text-align: center; font-size: 13px; font-weight: 700; color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 8px; }
+        .pricing-card.featured .support-strip { background: rgba(6, 182, 212, 0.1); border-color: rgba(6, 182, 212, 0.2); }
+        .card-footer-info { padding: 24px; text-align: center; background: rgba(0,0,0,0.1); border-top: 1px solid rgba(255, 255, 255, 0.08); }
+        .best-for { font-size: 12px; color: #94A3B8; margin-bottom: 16px; }
+        .best-for strong { color: #FFFFFF; display: block; margin-top: 2px; font-size: 13px; }
+        
+        /* Add-on Grid UI Specs */
+        .addons-section { padding: 60px 0; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+        .addons-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 32px; }
+        .addon-card { background: #0F172A !important; border: 1px solid rgba(255, 255, 255, 0.08) !important; padding: 24px 20px; border-radius: 14px; text-align: center; transition: all 0.3s ease; opacity: 0; animation: fadeInUp 0.6s ease forwards; }
+        .addons-grid .addon-card:nth-child(1) { animation-delay: 0.1s; }
+        .addons-grid .addon-card:nth-child(2) { animation-delay: 0.15s; }
+        .addons-grid .addon-card:nth-child(3) { animation-delay: 0.2s; }
+        .addons-grid .addon-card:nth-child(4) { animation-delay: 0.25s; }
+        .addons-grid .addon-card:nth-child(5) { animation-delay: 0.3s; }
+        .addons-grid .addon-card:nth-child(6) { animation-delay: 0.35s; }
+        .addons-grid .addon-card:nth-child(7) { animation-delay: 0.4s; }
+        .addon-card:hover { transform: translateY(-5px) !important; border-color: rgba(6, 182, 212, 0.4) !important; }
+        .addon-icon { font-size: 24px; color: #06B6D4; margin-bottom: 12px; }
+        .addon-card h4 { font-size: 15px; font-weight: 600; color: #FFFFFF; margin-bottom: 6px; }
+        .addon-price { font-size: 14px; color: #2563EB; font-weight: 700; }
+
+        /* Premium Floating Custom Discount Strip Hook */
+        .discount-whatsapp-strip {
+            margin: 40px auto 60px auto;
+            max-width: 800px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(6, 182, 212, 0.08) 100%);
+            border: 1px dashed rgba(6, 182, 212, 0.4);
+            padding: 24px;
+            border-radius: 16px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            animation: fadeInUp 0.8s ease forwards;
+            animation-delay: 0.5s;
+            opacity: 0;
+        }
+        .discount-whatsapp-strip h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #FFFFFF;
+            letter-spacing: -0.5px;
+        }
+        .discount-whatsapp-strip h3 span { color: #25D366; }
+        .discount-btn {
+            background: #25D366;
+            color: #FFFFFF;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+        .discount-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+        }
+
+        /* Light Theme Context Mapping */
+        body.light-theme .inner-hero h1, body.light-theme .discount-whatsapp-strip h3 { color: #0F172A; }
+        body.light-theme .pricing-card, body.light-theme .addon-card { background: #FFFFFF !important; border-color: rgba(15,23,42,0.08) !important; box-shadow: 0 10px 30px rgba(15,23,42,0.04); }
+        body.light-theme .plan-price, body.light-theme .features-title, body.light-theme .addon-card h4, body.light-theme .best-for strong { color: #0F172A; }
+        body.light-theme .support-strip { color: #2563EB; }
+        body.light-theme .pricing-card.featured .support-strip { color: #06B6D4; }
+        body.light-theme .discount-whatsapp-strip { background: rgba(37, 99, 235, 0.03); border-color: rgba(37, 99, 235, 0.2); }
+    </style>
+</head>
+<body>
+
+    <header class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="edux png.png" alt="EduX IT Services Logo" class="nav-logo-img">
+            </a>
+            <div class="nav-btns">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="index.html" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Back to Hub</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="inner-hero">
+        <div class="container">
+            <span class="badge">Professional Websites | Affordable Prices | Powerful Results</span>
+            <h1>Website Development Services</h1>
+            <p>EduX IT Services specializes in delivering innovative digital solutions that help businesses grow online. We create modern websites, powerful applications, AI-powered solutions, and scalable software tailored to business needs.</p>
+        </div>
+    </section>
+
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Packages</span>
+                <h2>Website Development Packages</h2>
+            </div>
+
+            <div class="pricing-grid">
+                
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <div class="plan-title">Starter Plan</div>
+                        <div class="plan-price">₹9,950<span>One Time</span></div>
+                    </div>
+                    <div class="card-body">
+                        <div class="features-title">Included Features:</div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> 5 Professional Pages</li>
+                            <li><i class="fas fa-check-circle"></i> Responsive Mobile Design</li>
+                            <li><i class="fas fa-check-circle"></i> Contact Form</li>
+                            <li><i class="fas fa-check-circle"></i> WhatsApp Integration</li>
+                            <li><i class="fas fa-check-circle"></i> Google Maps Integration</li>
+                            <li><i class="fas fa-check-circle"></i> Basic SEO Setup</li>
+                            <li><i class="fas fa-check-circle"></i> SSL Certificate</li>
+                            <li><i class="fas fa-check-circle"></i> Free Domain (1 Year)</li>
+                            <li><i class="fas fa-check-circle"></i> Free Hosting (1 Year)</li>
+                            <li><i class="fas fa-check-circle"></i> Social Media Links</li>
+                            <li><i class="fas fa-check-circle"></i> Gallery Section</li>
+                            <li><i class="fas fa-check-circle"></i> Inquiry Form</li>
+                            <li><i class="fas fa-check-circle"></i> Delivery within 5-7 Days</li>
+                        </ul>
+                    </div>
+                    <div class="support-strip"><i class="fas fa-gift"></i> 6 Months Support</div>
+                    <div class="card-footer-info">
+                        <div class="best-for">Best For: <strong>Local Businesses, Shops, Startups</strong></div>
+                        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20interested%20in%20the%20Starter%20Plan%20(₹9,950)." target="_blank" class="btn btn-primary btn-block">Choose Starter</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="card-header">
+                        <div class="plan-title">Business Plan</div>
+                        <div class="plan-price">₹14,999<span>One Time</span></div>
+                    </div>
+                    <div class="card-body">
+                        <div class="features-title">Included Features:</div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> Up to 10 Pages</li>
+                            <li><i class="fas fa-check-circle"></i> Premium UI Design</li>
+                            <li><i class="fas fa-check-circle"></i> Advanced Responsive Layout</li>
+                            <li><i class="fas fa-check-circle"></i> WhatsApp Integration</li>
+                            <li><i class="fas fa-check-circle"></i> Speed Optimization</li>
+                            <li><i class="fas fa-check-circle"></i> Social Media Integration</li>
+                            <li><i class="fas fa-check-circle"></i> Google Business Setup</li>
+                            <li><i class="fas fa-check-circle"></i> SEO Optimized Structure</li>
+                            <li><i class="fas fa-check-circle"></i> Admin Panel</li>
+                            <li><i class="fas fa-check-circle"></i> SSL Certificate</li>
+                            <li><i class="fas fa-check-circle"></i> Free Domain (1 Year)</li>
+                            <li><i class="fas fa-check-circle"></i> Free Hosting (1 Year)</li>
+                            <li><i class="fas fa-check-circle"></i> 1 Year Support</li>
+                            <li><i class="fas fa-check-circle"></i> Delivery within 7-10 Days</li>
+                        </ul>
+                    </div>
+                    <div class="support-strip"><i class="fas fa-gift"></i> 1 Year Support</div>
+                    <div class="card-footer-info">
+                        <div class="best-for">Best For: <strong>Coaching Centers, Clinics, Restaurants, Startups</strong></div>
+                        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20interested%20in%20the%20Business%20Plan%20(₹14,999)." target="_blank" class="btn btn-primary btn-block">Choose Business</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <div class="plan-title">Premium Plan</div>
+                        <div class="plan-price">₹29,999<span>One Time</span></div>
+                    </div>
+                    <div class="card-body">
+                        <div class="features-title">Included Features:</div>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> Unlimited Pages</li>
+                            <li><i class="fas fa-check-circle"></i> Custom UI/UX Design</li>
+                            <li><i class="fas fa-check-circle"></i> Booking System</li>
+                            <li><i class="fas fa-check-circle"></i> Payment Gateway Integration</li>
+                            <li><i class="fas fa-check-circle"></i> Advanced SEO Setup</li>
+                            <li><i class="fas fa-check-circle"></i> Analytics Dashboard</li>
+                            <li><i class="fas fa-check-circle"></i> Business Email Setup</li>
+                            <li><i class="fas fa-check-circle"></i> Premium Hosting</li>
+                            <li><i class="fas fa-check-circle"></i> SSL Certificate</li>
+                            <li><i class="fas fa-check-circle"></i> Free Domain (1 Year)</li>
+                            <li><i class="fas fa-check-circle"></i> Priority Support</li>
+                            <li><i class="fas fa-check-circle"></i> 3 Months Maintenance</li>
+                            <li><i class="fas fa-check-circle"></i> Performance Optimization</li>
+                            <li><i class="fas fa-check-circle"></i> Delivery within 10-15 Days</li>
+                        </ul>
+                    </div>
+                    <div class="support-strip"><i class="fas fa-gift"></i> 2 Years Support</div>
+                    <div class="card-footer-info">
+                        <div class="best-for">Best For: <strong>Growing Businesses, Brands & Enterprises</strong></div>
+                        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20interested%20in%20the%20Premium%20Plan%20(₹29,999)." target="_blank" class="btn btn-primary btn-block">Choose Premium</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="addons-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Customizations</span>
+                <h2>Add-On Services</h2>
+            </div>
+            <div class="addons-grid">
+                <div class="addon-card">
+                    <div class="addon-icon"><i class="fas fa-bezier-curve"></i></div>
+                    <h4>Logo Design</h4>
+                    <div class="addon-price">₹1,500+</div>
+                </div>
+                <div class="addon-card">
+                    <div class="addon-icon"><i class="fas fa-search-plus"></i></div>
+                    <h4>SEO Services</h4>
+                    <div class="addon-price">₹5,000+</div>
+                </div>
+                <div class="addon-card">
+                    <div class="addon-icon"><i class="fab fa-google"></i></div>
+                    <h4>Google Business Profile Setup</h4>
+                    <div class="addon-price">₹2,000+</div>
+                </div>
+                <div class="addon-card">
+                    <div class="addon-icon"><i class="fas fa-tools"></i></div>
+                    <h4>Website Maintenance</h4>
+                    <div class="addon-price">₹500/month</div>
+                </div>
+                <div class="addon-card">
+                    <div class="addon-icon"><i class="fas fa-file-alt"></i></div>
+                    <h4>Additional Page</h4>
+                    <div class="addon-price">₹500/page</div>
+                </div>
+                <div class="addon-card">
+                    <div class="addon-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <h4>E-Commerce Store</h4>
+                    <div class="addon-price">Starting ₹15,000</div>
+                </div>
+                <div class="addon-card">
+                    <div class="addon-icon"><i class="fas fa-comment-dots"></i></div>
+                    <h4>AI Chatbot Integration</h4>
+                    <div class="addon-price">Starting ₹8,000</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="discount-whatsapp-strip">
+        <h3>For more discount contact us on <span>WhatsApp</span></h3>
+        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20looking%20for%20a%20special%20discount%20on%20Website%20Development%20packages." target="_blank" class="discount-btn">
+            <i class="fab fa-whatsapp"></i> Get Premium Discount
+        </a>
+    </div>
+
+    <footer>
+        <div class="container text-center" style="padding-bottom: 20px;">
+            <p style="color: #94A3B8; font-size: 14px;">Have questions? Contact us at <strong>eduxitservices@gmail.com</strong> or call <strong>+91 88568 15411</strong></p>
+            <p style="color: #94A3B8; font-size: 12px; margin-top: 10px;">&copy; 2026 EduX IT Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20would%20like%20to%20know%20more%20about%20your%20services." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = themeToggle.querySelector('i');
+        
+        // Loader handling fallback directly
+        const loader = document.getElementById('loader');
+        if (loader) {
+            setTimeout(() => {
+                loader.style.opacity = '0';
+                setTimeout(() => loader.style.display = 'none', 600);
+            }, 300);
+        }
+
+        if (localStorage.getItem('theme') === 'light') {
+            document.body.classList.add('light-theme');
+            themeIcon.classList.replace('fa-moon', 'fa-sun');
+        }
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('light-theme');
+            if (document.body.classList.contains('light-theme')) {
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+                localStorage.setItem('theme', 'light');
+            } else {
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+    </script>
+</body>
+</html>

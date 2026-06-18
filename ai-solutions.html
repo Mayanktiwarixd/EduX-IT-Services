@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Next-Gen AI Powered Solutions by EduX IT Services. Transform your business with Artificial Intelligence.">
+    <title>AI Powered Solutions | EduX IT Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- Premium Inline Keyframes Animations --- */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.96); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* Dedicated Page Visual System Override */
+        .inner-hero { padding: 160px 0 60px 0; background: linear-gradient(180deg, rgba(37,99,235,0.08) 0%, transparent 100%); text-align: center; }
+        .inner-hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 16px; letter-spacing: -1px; color: #FFFFFF; animation: fadeInUp 0.6s ease forwards; }
+        .inner-hero p { max-width: 720px; margin: 0 auto; color: #94A3B8; font-size: 17px; animation: fadeInUp 0.8s ease forwards; }
+        
+        /* AI Solutions Custom Grid */
+        .ai-services-section { padding: 40px 0 60px 0; }
+        .ai-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px; }
+        
+        .ai-card { 
+            background: #0F172A !important; 
+            border: 1px solid rgba(255, 255, 255, 0.08) !important; 
+            border-radius: 20px; 
+            padding: 32px;
+            display: flex; 
+            flex-direction: column; 
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); 
+            position: relative;
+            opacity: 0;
+            animation: scaleIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .ai-grid .ai-card:nth-child(1) { animation-delay: 0.05s; }
+        .ai-grid .ai-card:nth-child(2) { animation-delay: 0.15s; }
+        .ai-grid .ai-card:nth-child(3) { animation-delay: 0.25s; }
+        .ai-grid .ai-card:nth-child(4) { animation-delay: 0.35s; }
+        .ai-grid .ai-card:nth-child(5) { animation-delay: 0.45s; }
+        .ai-grid .ai-card:nth-child(6) { animation-delay: 0.55s; }
+
+        .ai-card:hover { transform: translateY(-8px) !important; border-color: rgba(6, 182, 212, 0.4) !important; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+        
+        .ai-card-header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+        .ai-icon { width: 50px; height: 50px; background: rgba(6, 182, 212, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; color: #06B6D4; }
+        .ai-card-header h3 { font-size: 20px; font-weight: 700; color: #FFFFFF; }
+        
+        .ai-features-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+        .ai-features-list li { font-size: 14px; color: #94A3B8; display: flex; align-items: center; gap: 10px; text-align: left; }
+        .ai-features-list li i { color: #06B6D4; font-size: 12px; }
+
+        /* Why Choose Section Adjustments */
+        .wcu-ai-section { padding: 60px 0; border-top: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.01); }
+        .wcu-ai-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; text-align: center; }
+        .wcu-ai-card { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.04); padding: 24px; border-radius: 14px; transition: var(--transition); }
+        .wcu-ai-card:hover { border-color: rgba(37,99,235,0.2); }
+        .wcu-ai-card i { font-size: 28px; color: #2563EB; margin-bottom: 14px; display: block; }
+        .wcu-ai-card h4 { font-size: 15px; font-weight: 700; color: #FFFFFF; }
+
+        /* Horizontal Minimalist Stats Block */
+        .horizontal-stats-section { padding: 60px 0; background: #060913; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.08); }
+        .stats-three-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+        .minimal-stat-card { background: rgba(15, 23, 42, 0.3); border: 1px solid rgba(255, 255, 255, 0.04); border-radius: 14px; padding: 30px; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 130px; }
+        .stat-number { font-size: 36px; font-weight: 800; color: #2563EB; line-height: 1; margin-bottom: 8px; }
+        .stat-label { font-size: 13px; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 500; }
+
+        /* Premium Floating Custom Discount Strip Hook */
+        .discount-whatsapp-strip {
+            margin: 60px auto 60px auto;
+            max-width: 800px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(6, 182, 212, 0.08) 100%);
+            border: 1px dashed rgba(6, 182, 212, 0.4);
+            padding: 32px 24px;
+            border-radius: 16px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            animation: fadeInUp 0.8s ease forwards;
+            opacity: 0;
+        }
+        .discount-whatsapp-strip h3 { font-size: 22px; font-weight: 700; color: #FFFFFF; letter-spacing: -0.5px; }
+        .discount-whatsapp-strip p { color: #94A3B8; font-size: 14px; margin-top: -6px; }
+        .discount-whatsapp-strip h3 span { color: #25D366; }
+        .discount-btn {
+            background: #25D366; color: #FFFFFF; padding: 12px 28px; border-radius: 8px; font-weight: 700; font-size: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3); border: none; cursor: pointer;
+        }
+        .discount-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5); }
+
+        /* Light Theme Context Mapping */
+        body.light-theme .inner-hero h1, body.light-theme .discount-whatsapp-strip h3, body.light-theme .wcu-ai-card h4 { color: #0F172A; }
+        body.light-theme .ai-card-header h3 { color: #0F172A; }
+        body.light-theme .ai-card, body.light-theme .wcu-ai-card, body.light-theme .minimal-stat-card { background: #FFFFFF !important; border-color: rgba(15,23,42,0.08) !important; box-shadow: 0 10px 30px rgba(15,23,42,0.04); }
+        body.light-theme .stat-number { color: #2563EB; }
+        body.light-theme .horizontal-stats-section { background: #F1F5F9; }
+        body.light-theme .discount-whatsapp-strip { background: rgba(37, 99, 235, 0.03); border-color: rgba(37, 99, 235, 0.2); }
+    </style>
+</head>
+<body>
+
+    <!-- Premium Header Navbar -->
+    <header class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-wrapper">
+                <img src="edux png.png" alt="EduX IT Services Logo" class="nav-logo-img">
+            </a>
+            <div class="nav-btns">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="index.html" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Back to Hub</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service Hero Introduction -->
+    <section class="inner-hero">
+        <div class="container">
+            <span class="badge">🤖 AI Powered Solutions</span>
+            <h1>Transform Your Business with Artificial Intelligence</h1>
+            <p>We help businesses automate processes, improve customer experience, and make smarter decisions using AI-powered technologies.</p>
+        </div>
+    </section>
+
+    <!-- AI Solutions Core Grid Layout -->
+    <section class="ai-services-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">AI Engine Stacks</span>
+                <h2>Our AI Services</h2>
+            </div>
+
+            <div class="ai-grid">
+                
+                <!-- Chatbot Dev -->
+                <div class="ai-card">
+                    <div class="ai-card-header">
+                        <div class="ai-icon"><i class="fas fa-comments-dollar"></i></div>
+                        <h3>AI Chatbot Development</h3>
+                    </div>
+                    <ul class="ai-features-list">
+                        <li><i class="fas fa-circle"></i> 24/7 customer support chatbots</li>
+                        <li><i class="fas fa-circle"></i> Website & WhatsApp integration</li>
+                        <li><i class="fas fa-circle"></i> Lead generation automation</li>
+                    </ul>
+                </div>
+
+                <!-- Content Generation -->
+                <div class="ai-card">
+                    <div class="ai-card-header">
+                        <div class="ai-icon"><i class="fas fa-pen-alt"></i></div>
+                        <h3>AI Content Generation</h3>
+                    </div>
+                    <ul class="ai-features-list">
+                        <li><i class="fas fa-circle"></i> Blog writing</li>
+                        <li><i class="fas fa-circle"></i> Social media captions</li>
+                        <li><i class="fas fa-circle"></i> Product descriptions</li>
+                        <li><i class="fas fa-circle"></i> Marketing content</li>
+                    </ul>
+                </div>
+
+                <!-- Image & Design -->
+                <div class="ai-card">
+                    <div class="ai-card-header">
+                        <div class="ai-icon"><i class="fas fa-magic"></i></div>
+                        <h3>AI Image & Design Creation</h3>
+                    </div>
+                    <ul class="ai-features-list">
+                        <li><i class="fas fa-circle"></i> AI-generated marketing creatives</li>
+                        <li><i class="fas fa-circle"></i> Social media posts</li>
+                        <li><i class="fas fa-circle"></i> Banner & ad creatives</li>
+                    </ul>
+                </div>
+
+                <!-- Voice & Video -->
+                <div class="ai-card">
+                    <div class="ai-card-header">
+                        <div class="ai-icon"><i class="fas fa-microphone-alt"></i></div>
+                        <h3>AI Voice & Video Solutions</h3>
+                    </div>
+                    <ul class="ai-features-list">
+                        <li><i class="fas fa-circle"></i> AI voiceovers</li>
+                        <li><i class="fas fa-circle"></i> Text-to-speech conversion</li>
+                        <li><i class="fas fa-circle"></i> AI video generation</li>
+                    </ul>
+                </div>
+
+                <!-- Business Automation -->
+                <div class="ai-card">
+                    <div class="ai-card-header">
+                        <div class="ai-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3>AI Business Automation</h3>
+                    </div>
+                    <ul class="ai-features-list">
+                        <li><i class="fas fa-circle"></i> Automated email responses</li>
+                        <li><i class="fas fa-circle"></i> Workflow automation</li>
+                        <li><i class="fas fa-circle"></i> CRM integrations</li>
+                    </ul>
+                </div>
+
+                <!-- Data Analysis -->
+                <div class="ai-card">
+                    <div class="ai-card-header">
+                        <div class="ai-icon"><i class="fas fa-chart-pie"></i></div>
+                        <h3>AI Data Analysis & Insights</h3>
+                    </div>
+                    <ul class="ai-features-list">
+                        <li><i class="fas fa-circle"></i> Business reporting</li>
+                        <li><i class="fas fa-circle"></i> Customer behavior analysis</li>
+                        <li><i class="fas fa-circle"></i> Performance tracking dashboards</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose AI Value Strip -->
+    <section class="wcu-ai-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Value Architecture</span>
+                <h2>Why Choose Our AI Solutions?</h2>
+            </div>
+            <div class="wcu-ai-grid">
+                <div class="wcu-ai-card">
+                    <i class="fas fa-rocket"></i>
+                    <h4>Increase Productivity</h4>
+                </div>
+                <div class="wcu-ai-card">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h4>Reduce Operational Costs</h4>
+                </div>
+                <div class="wcu-ai-card">
+                    <i class="fas fa-bolt"></i>
+                    <h4>Automate Repetitive Tasks</h4>
+                </div>
+                <div class="wcu-ai-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Improve Business Growth</h4>
+                </div>
+                <div class="wcu-ai-card">
+                    <i class="fas fa-smile-beam"></i>
+                    <h4>Better Customer Experience</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horizontal Minimalist Stats Block -->
+    <section class="horizontal-stats-section">
+        <div class="container stats-three-grid">
+            <div class="minimal-stat-card">
+                <h3 class="stat-number">5+</h3>
+                <p class="stat-label">AI Projects Delivered</p>
+            </div>
+            <div class="minimal-stat-card">
+                <h3 class="stat-number">99%</h3>
+                <p class="stat-label">Client Focus</p>
+            </div>
+            <div class="minimal-stat-card">
+                <h3 class="stat-number"><i class="fas fa-headset" style="font-size:28px;"></i></h3>
+                <p class="stat-label">24/7 AI Support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Discount Trigger Callout Strip -->
+    <div class="discount-whatsapp-strip">
+        <h3>Ready to Transform Your Business with <span>AI?</span></h3>
+        <p>Let's build intelligent solutions that save time, increase efficiency, and drive growth.</p>
+        <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20am%20interested%20in%20your%20AI%20Powered%20Solutions%20and%20want%20to%20claim%20my%20discount." target="_blank" class="discount-btn">
+            Get Free Consultation Today <i class="fas fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <!-- Footer Contact Strip -->
+    <footer>
+        <div class="container text-center" style="padding-bottom: 20px;">
+            <p style="color: #94A3B8; font-size: 14px;">Have questions? Contact us at <strong>eduxitservices@gmail.com</strong> or call <strong>+91 88568 15411</strong></p>
+            <p style="color: #94A3B8; font-size: 12px; margin-top: 10px;">&copy; 2026 EduX IT Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Global Floating WhatsApp Action -->
+    <a href="https://wa.me/918856815411?text=Hello%20EduX%20IT%20Services,%20I%20would%20like%20to%20know%20more%20about%20your%20services." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Theme Control & Inline Initialization Engine -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggle = document.getElementById('theme-toggle');
+            const themeIcon = themeToggle.querySelector('i');
+            
+            // Fast loader layer killer
+            const loader = document.getElementById('loader');
+            if (loader) {
+                setTimeout(() => {
+                    loader.style.opacity = '0';
+                    setTimeout(() => loader.style.display = 'none', 600);
+                }, 300);
+            }
+
+            // Theme Storage Verification
+            if (localStorage.getItem('theme') === 'light') {
+                document.body.classList.add('light-theme');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            }
+            themeToggle.addEventListener('click', () => {
+                document.body.classList.toggle('light-theme');
+                if (document.body.classList.contains('light-theme')) {
+                    themeIcon.classList.replace('fa-moon', 'fa-sun');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    themeIcon.classList.replace('fa-sun', 'fa-moon');
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+
+            const animatedElements = document.querySelectorAll('.ai-card, .wcu-ai-card');
+            animatedElements.forEach(el => el.classList.add('animate-ready'));
+        });
+    </script>
+</body>
+</html>
